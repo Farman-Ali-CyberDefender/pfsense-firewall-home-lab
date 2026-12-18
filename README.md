@@ -4,14 +4,6 @@ Implementation and testing of a software-based **pfSense** firewall deployed on 
 
 ---
 
-## Team Members (Roll Numbers)
-
-- `22BSCYS002`
-- `22BSCYS017`
-- `22BSCYS049`
-- `22BSCYS050`
-
----
 
 ## Project Agenda
 
